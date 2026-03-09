@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fish Predictor PRO v12</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+<div class="title">Fish Predictor PRO v12</div>
+<div class="subtitle">Strike probability • moon illumination • 48h forecast</div>
+</header>
+
+<section class="toolbar">
+
+<div class="search-row">
+<input id="locationInput" placeholder="Cari lokasi mancing">
+<button id="searchBtn">Cari</button>
+<button id="gpsBtn">GPS</button>
+</div>
+
+<div class="filter-row">
+
+<div class="field">
+<label>Target ikan</label>
+<select id="fishType">
+<option value="general">Semua ikan</option>
+<option value="nila">Nila</option>
+<option value="lele">Lele</option>
+<option value="patin">Patin</option>
+<option value="gabus">Gabus</option>
+<option value="kakap">Kakap</option>
+<option value="tuna">Tuna</option>
+<option value="bandeng">Bandeng</option>
+<option value="kerapu">Kerapu</option>
+</select>
+</div>
+
+<div class="field">
+<label>Tipe perairan</label>
+<select id="waterType">
+<option value="freshwater">Air tawar</option>
+<option value="brackish">Payau</option>
+<option value="saltwater">Laut</option>
+</select>
+</div>
+
+</div>
+</section>
+
+<div id="map"></div>
+
+<main class="content">
+
+<section class="card">
+<div class="label">Strike Probability</div>
+<div class="score" id="score">--</div>
+<div id="statusText">Menunggu lokasi</div>
+</section>
+
+<section class="card">
+<div class="card-title">Kondisi Saat Ini</div>
+<div id="weatherNow"></div>
+</section>
+
+<section class="card">
+<div class="card-title">Moon Information</div>
+<div id="moonInfo"></div>
+</section>
+
+<section class="card">
+<div class="card-title">Tips Memancing</div>
+<div id="tips"></div>
+</section>
+
+<section class="card">
+<div class="card-title">Grafik Prediksi 48 Jam</div>
+<canvas id="chart" height="200"></canvas>
+</section>
+
+<section class="card">
+<div class="card-title">Prediksi 48 Jam Kedepan</div>
+<div id="forecast"></div>
+</section>
+
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
